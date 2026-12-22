@@ -52,13 +52,21 @@ local TABS = {
         Desc = "Loads the SkyHub UI.",
         Code = [[loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/ngKy67fiO6AjfePO/raw"))()]],
     },
-    { Name = "Tab 6",  Desc = "Empty slot. Add your own script.", Code = [[print("Tab 6 executed")]]  },
+    {
+        Name = "VoidHub",
+        Desc = "Loads the VoidHub UI.",
+        Code = [[loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/7hl70IhOWCOAlzHV/raw"))()]],
+    },
     {
         Name = "RumbleHub",
         Desc = "Loads the RumbleHub UI.",
         Code = [[loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/bKPSnniKvMUBrvQ5/raw"))()]],
     },
-    { Name = "Tab 8",  Desc = "Empty slot. Add your own script.", Code = [[print("Tab 8 executed")]]  },
+    {
+        Name = "EchoHub",
+        Desc = "Loads the EchoHub UI.",
+        Code = [[loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/c8y3tV_Y-6E99x4i/raw"))()]],
+    },
     { Name = "Tab 9",  Desc = "Empty slot. Add your own script.", Code = [[print("Tab 9 executed")]]  },
     { Name = "Tab 10", Desc = "Empty slot. Add your own script.", Code = [[print("Tab 10 executed")]] },
 }
